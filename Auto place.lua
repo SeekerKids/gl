@@ -219,7 +219,7 @@ local function findNearestDrop(item_id)
 
     local best, best_dist = nil, math.huge
     for _, obj in pairs(objs) do
-        if obj.id == item_id then
+        if obj.id == itemid then
             local dx = p.posX - obj.posX
             local dy = p.posY - obj.posY
             local dist = dx * dx + dy * dy  -- tanpa sqrt, cukup buat banding
