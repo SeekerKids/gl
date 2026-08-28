@@ -235,3 +235,17 @@ AddButton("Start Harvest", "StartHarvest")
 AddButton("Stop Harvest", "StopHarvest")
 
 log("Module siap. Pilih provider lalu tekan Start.")
+
+-- ============================================
+--   AKTIFKAN HOOK (WAJIB — agar OnDraw terpanggil
+--   dan modul muncul di UI)
+-- ============================================
+
+-- Hook variant kosong (placeholder). applyHook() di bawahnya
+-- yang sebenarnya mengaktifkan 'ondraw' -> memanggil OnDraw.
+local function onVariant(var, pkt)
+    -- tidak perlu memproses apa-apa untuk script ini
+end
+
+addHook(onVariant, "onVariant")
+applyHook()
